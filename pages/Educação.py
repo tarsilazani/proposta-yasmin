@@ -18,7 +18,7 @@ st.markdown(
     mudanças estruturais no acesso à educação superior no Brasil.
     """, unsafe_allow_html=True)
 
-"#474A49"
+
 st.markdown(
     """
     <div style="
